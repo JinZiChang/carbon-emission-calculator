@@ -82,7 +82,7 @@ def main():
         print(f"  CCER 可抵消  ：{ccer:.2f} 吨（≤ 排放量 × {K_CCER*100:.0f}%）")
         print(f"  需购买配额   ：{to_buy:.2f} 吨")
         print(f"  配额采购成本 ：约 {buy_cost:,.0f} 元（政府指导价 {K_PRICE:.0f} 元/吨）")
-        print(f"  ⚠️  提示：配额不足，建议提前采购，或搭配绿电、碳汇降低合规成本")
+        print(f"  提示：配额不足，建议提前采购，或搭配绿电、碳汇降低合规成本")
     else:
         print(f"  配额盈余     ：{K_QUOTA - emission:.2f} 吨（可结转或挂牌出售）")
         print(f"  无需购买配额，履约压力较小")
@@ -102,7 +102,7 @@ def main():
     plt.tight_layout()
     plt.savefig("碳排放月度趋势图.png", dpi=200)
     plt.close()
-    print("\n  ✅ 已保存：碳排放月度趋势图.png")
+    print(" 已保存：碳排放月度趋势图.png")
 
     # 6. 饼图
     plt.figure(figsize=(6, 6))
@@ -113,9 +113,9 @@ def main():
     plt.tight_layout()
     plt.savefig("碳排放来源占比图.png", dpi=200)
     plt.close()
-    print("  ✅ 已保存：碳排放来源占比图.png")
+    print(" 已保存：碳排放来源占比图.png")
 
-    print("\n✅ 程序运行完毕！")
+    print(" 程序运行完毕！")
 
 
 if __name__ == "__main__":
